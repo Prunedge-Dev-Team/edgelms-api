@@ -5,9 +5,7 @@ __pycache__/
 .idea/
 logs/celery.log
 celerybeat-schedule
-.vscode/
 setup.cfg
-.env
 **/migrations/**
 !**/migrations
 !**/migrations/__init__.py
@@ -15,5 +13,10 @@ setup.cfg
 celerybeat.pid
 app/logs/debug.log
 app/logs/celery.log
-.env
 /k8s/secrets/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
